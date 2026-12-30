@@ -1,0 +1,28 @@
+{
+  "repository": "enterprise-revenue-systems-lab",
+  "baseline_revision": "ce6cb9f96d17811ac345f63224cf76321d1f3b25",
+  "captured_utc": "2026-12-29T22:58:03.138246+00:00",
+  "redesigned_web_sha256": {
+    "web/index.html": "e1cf5f00d78121d0304f300da8d905c152fe6b993661c709050dba233786de07",
+    "web/style.css": "418983afde933816c019585a5cdb27fcfe2b44812dc2760a3c7c12d94bca081b"
+  },
+  "screenshots_sha256": {
+    "after-analytics-1440.png": "0895bafd8217706ac0973a74f749e10680b3ae08099b7b8aa94483900a39b25a",
+    "after-integrity-1440.png": "6425b44c9c5baf0714fc7f3bba881d40e978a572889ceeacb62b0b3593c9d633",
+    "after-mobile-320.png": "f533cc3b6d711b1321807a022eadcba5ae1ed8589e8a0da527a4f0fcfe49e4e4",
+    "after-mobile-390.png": "5aec55331f5adf456fd59e99a2e4be598e360aa66035d228f0de9307e7678797",
+    "after-release-1440.png": "2b684d12a5fd25c335a8527da147b8385329d5ae0005882052eaadba55d4aab9",
+    "after-seller-1440.png": "475e772a3e1c5fd48980e9eed76823bd212ad9a6adf12d1ce2523084b2c5a0ca",
+    "before-integrity-1440.png": "f761ffe5daa88296686c9fc6e3dda8cb955555a4a4bb1f5e2ff8406c7706f2ee",
+    "before-release-1440.png": "60904f7aa06c3fa669d662d0cd073569331eb25b3810741e6c62c382a559ba44",
+    "before-seller-1440.png": "9754fc24368b559b7f88d524552e44ea76224d41d2398f1d93d8d7a9235595f2"
+  },
+  "wcag_21_aa_views": 4,
+  "wcag_21_aa_violations": 0,
+  "wcag_21_aa_incomplete": 0,
+  "responsive_checks": 20,
+  "responsive_overflows": 0,
+  "smoke_status": "passed",
+  "smoke_checks_passed": 53,
+  "smoke_failures": []
+}

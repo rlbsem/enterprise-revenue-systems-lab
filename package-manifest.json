@@ -27,8 +27,8 @@
       "bytes": 759
     },
     "README.md": {
-      "sha256": "14690aac298f65ab2d375e0ca4004504fee3f353c982e54aa2af8cabfd410a41",
-      "bytes": 26340
+      "sha256": "297e0ba701906814e7484b8606cec99c6aaeec69817277c2a20c4b75fa3c8406",
+      "bytes": 26786
     },
     "compose.yaml": {
       "sha256": "6fa832fadd466e69af04f07610315cb04d3c13a6d53d94334a2fd805fccfcf8f",
@@ -141,6 +141,50 @@
     "docs/evidence/architecture-assurance/verification.json": {
       "sha256": "87bd091f3c10a939cf7a7277ea937259af45f151fc4521daf61a3db72a76ab81",
       "bytes": 3465
+    },
+    "docs/evidence/console-redesign/README.md": {
+      "sha256": "a696e64f9190247ec54cee0966f6481eb4de40e786b6ff3f6f82f30fa9d3b8b0",
+      "bytes": 1255
+    },
+    "docs/evidence/console-redesign/after-analytics-1440.png": {
+      "sha256": "0895bafd8217706ac0973a74f749e10680b3ae08099b7b8aa94483900a39b25a",
+      "bytes": 271223
+    },
+    "docs/evidence/console-redesign/after-integrity-1440.png": {
+      "sha256": "6425b44c9c5baf0714fc7f3bba881d40e978a572889ceeacb62b0b3593c9d633",
+      "bytes": 269968
+    },
+    "docs/evidence/console-redesign/after-mobile-320.png": {
+      "sha256": "f533cc3b6d711b1321807a022eadcba5ae1ed8589e8a0da527a4f0fcfe49e4e4",
+      "bytes": 198809
+    },
+    "docs/evidence/console-redesign/after-mobile-390.png": {
+      "sha256": "5aec55331f5adf456fd59e99a2e4be598e360aa66035d228f0de9307e7678797",
+      "bytes": 198616
+    },
+    "docs/evidence/console-redesign/after-release-1440.png": {
+      "sha256": "2b684d12a5fd25c335a8527da147b8385329d5ae0005882052eaadba55d4aab9",
+      "bytes": 473130
+    },
+    "docs/evidence/console-redesign/after-seller-1440.png": {
+      "sha256": "475e772a3e1c5fd48980e9eed76823bd212ad9a6adf12d1ce2523084b2c5a0ca",
+      "bytes": 219329
+    },
+    "docs/evidence/console-redesign/before-integrity-1440.png": {
+      "sha256": "f761ffe5daa88296686c9fc6e3dda8cb955555a4a4bb1f5e2ff8406c7706f2ee",
+      "bytes": 253309
+    },
+    "docs/evidence/console-redesign/before-release-1440.png": {
+      "sha256": "60904f7aa06c3fa669d662d0cd073569331eb25b3810741e6c62c382a559ba44",
+      "bytes": 447042
+    },
+    "docs/evidence/console-redesign/before-seller-1440.png": {
+      "sha256": "9754fc24368b559b7f88d524552e44ea76224d41d2398f1d93d8d7a9235595f2",
+      "bytes": 194211
+    },
+    "docs/evidence/console-redesign/provenance.json": {
+      "sha256": "18327adc825b2409907a0eba6403a2f997bec80092b8f7c3c0fcfded5c2c3e96",
+      "bytes": 1523
     },
     "docs/evidence/gtm-integration/README.md": {
       "sha256": "48f08f5c6481de8fbbf7a11d11a59bcb7ab1418e72b75bfb61682b5f02e052b6",
@@ -3247,8 +3291,8 @@
       "bytes": 16026
     },
     "web/index.html": {
-      "sha256": "75b4862b4cc1e08116f53ff9c7b33cf5858d6ac9de0e09413b41b80e3b52b15e",
-      "bytes": 9342
+      "sha256": "e1cf5f00d78121d0304f300da8d905c152fe6b993661c709050dba233786de07",
+      "bytes": 10822
     },
     "web/integrity.js": {
       "sha256": "a7b4d930a5bf34f4a4ba1571a0a34decfea39ac04434c6f802b595cd68679752",
@@ -3271,8 +3315,8 @@
       "bytes": 14788
     },
     "web/style.css": {
-      "sha256": "94b9ac91977dce6856f25c80d7d5a499bd0eca98e7ae8ac8d3956502477fa1c4",
-      "bytes": 24184
+      "sha256": "418983afde933816c019585a5cdb27fcfe2b44812dc2760a3c7c12d94bca081b",
+      "bytes": 30004
     },
     "web/warehouse.js": {
       "sha256": "330168b6a1efabeecf97466794e85bda41debb20a335ce2ff282d60f6f6cd47d",
