@@ -27,8 +27,8 @@
       "bytes": 759
     },
     "README.md": {
-      "sha256": "041b0108497a6a3a441a08cfd39f8e9001e05904a5f45d8db97385ee5f7862c1",
-      "bytes": 29259
+      "sha256": "fb62f553cef52682acfa0fd56e5b42c096c7b208603a8c60a559f1444a58cff1",
+      "bytes": 29336
     },
     "compose.yaml": {
       "sha256": "6fa832fadd466e69af04f07610315cb04d3c13a6d53d94334a2fd805fccfcf8f",
@@ -1069,6 +1069,10 @@
     "docs/model-release-assurance.md": {
       "sha256": "8906282b12299554b104e2a403cbd337ae1e3793402712b9295bc35fc6fd427f",
       "bytes": 6439
+    },
+    "docs/portfolio-architecture-guide.md": {
+      "sha256": "2fba9d4e88796d23ce0e3351b74e3619ad506d8c3cdc738ce014ae5a5b6304ae",
+      "bytes": 9703
     },
     "docs/release-qa-eight.md": {
       "sha256": "f5727296e841bb33fb8d9170acb1440036aaa886b75a3ff31553f7fd45bf708e",
