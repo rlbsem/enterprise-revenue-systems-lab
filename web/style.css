@@ -638,7 +638,7 @@ th {
   color: #ffffff;
   font-weight: 600;
 }
-#import { display: block; margin: 10px 0; }
+#import { display: block; margin: 10px 0; max-width: 100%; width: 100%; }
 .empty { padding: 24px; color: var(--muted); border: 1px dashed var(--rule); }
 
 /* Sub-investigation executive summary strip */
@@ -869,7 +869,10 @@ th {
   table { display: block; overflow: auto; }
   .metrics, .integrity-amounts { grid-template-columns: 1fr; }
   .metric, .integrity-amounts > div { border-right: 0; }
-  .workspace, main, .case, #panel { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .workspace, main, .case, #panel, details, .provenance, .provenance > div, .intro, .intro > div, .principle { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  details { padding: 12px 14px; }
+  .toolbar > div { flex: 1 1 100%; max-width: 100%; }
+  input, select { max-width: 100%; min-width: 0; }
   .tag, .recording-badge, .source-repo-link, button.primary, .button, .breadcrumb { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
   .facts p { flex-wrap: wrap; }
   .tabs, .investigation-grid, pre, code { max-width: 100%; }
