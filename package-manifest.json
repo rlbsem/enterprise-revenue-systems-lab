@@ -1419,8 +1419,8 @@
       "bytes": 3378
     },
     "tests/test_release_qa_eight.py": {
-      "sha256": "1fa9c1a5f3519d31de5bc75ccb719c2c8edbe14433d6db8c505c65e58556f9d7",
-      "bytes": 4492
+      "sha256": "ff9e2361c240f614faa7c902cb1ebf3ae1cc08edb3f57dcf63a9bb8e839fb390",
+      "bytes": 4527
     },
     "tests/test_research.py": {
       "sha256": "d18227ddb521a326fafb1d35b233d8ebf12d041a8f57ed8f3309682983abe6fc",
