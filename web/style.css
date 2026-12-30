@@ -403,6 +403,7 @@ button.primary, .button {
 .case {
   border: 1px solid var(--rule);
   background: var(--surface);
+  overflow: hidden;
 }
 .case-heading {
   padding: 16px 22px;
@@ -604,7 +605,7 @@ footer {
 }
 
 table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
-td, th { padding: 9px 11px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+td, th { padding: 10px 12px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
 th {
   font-weight: 600;
   font-size: 12px;
@@ -848,7 +849,7 @@ th {
   .research-queue > h3, .research-queue > p, .research-queue > details { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
-  .masthead-bar, .ribbon-inner, main { padding-left: 14px; padding-right: 14px; }
+  .masthead-bar, .ribbon-inner, main { padding-left: 18px; padding-right: 18px; }
   .ribbon-note { display: none; }
   .investigation-grid {
     display: flex;
@@ -860,34 +861,29 @@ th {
   .columns, .provenance, .analytics-lineage, .release-scores, .research-queue, .research-rounds { grid-template-columns: 1fr; }
   .release-scores > div { border-right: 0; border-bottom: 1px solid var(--rule-soft); }
   .release-scores > div:last-child { border-bottom: 0; }
-  .case-heading { flex-direction: column; align-items: flex-start; padding: 14px 16px; }
-  .tabs { padding: 0 14px; gap: 12px; }
-  #panel { padding: 16px; }
+  .case-heading { flex-direction: column; align-items: flex-start; padding: 18px; }
+  .tabs { padding: 0 12px; gap: 10px; }
+  #panel { padding: 18px; }
   .toolbar .primary, .toolbar .button { flex: 1 1 100%; }
   .gtm-lanes a { flex: 1 1 100%; }
-  table { display: block; overflow-x: auto; }
+  table { display: block; overflow: auto; }
   .metrics, .integrity-amounts { grid-template-columns: 1fr; }
   .metric, .integrity-amounts > div { border-right: 0; }
-  .workspace, main, .case, #panel, .assurance-investigation, .acquisition-investigation, .economics-investigation, .warehouse-investigation { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .workspace, main, .case, #panel { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
   .tag, .recording-badge, .source-repo-link, button.primary, .button, .breadcrumb { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
   .facts p { flex-wrap: wrap; }
-  .assurance-investigation .facts p, .economics-investigation .facts p, .warehouse-investigation .facts p { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .assurance-table, .analytics-table, .tabs, .investigation-grid, pre, code { max-width: 100%; }
+  .tabs, .investigation-grid, pre, code { max-width: 100%; }
 }
 
-/* Atlas overrides over immutable assurance.css */
-.focus-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  align-items: center;
+/* Atlas color accents layered cleanly with immutable assurance.css */
+main .focus-links {
   padding: 9px 14px;
   margin: 0 0 16px;
   background: var(--surface);
   border: 1px solid var(--rule);
   font-size: 13px;
 }
-.focus-links span {
+main .focus-links span {
   width: auto;
   font-family: var(--font-mono);
   font-size: 11px;
@@ -896,38 +892,22 @@ th {
   font-weight: 600;
   margin-right: 4px;
 }
-.focus-links a {
+main .focus-links a {
   color: var(--teal);
   font-weight: 600;
   border-bottom: 1px solid var(--teal-border);
   padding-bottom: 1px;
 }
-.focus-links a:hover { border-bottom-color: var(--umber); color: var(--umber); text-decoration: none; }
-.economics-investigation .release-hero h2,
-.warehouse-investigation .release-hero h2,
-.assurance-investigation .release-hero h2 { color: var(--ink); font-size: 20px; line-height: 1.25; margin: 6px 0 8px; }
-.assurance-state {
+main .focus-links a:hover { border-bottom-color: var(--umber); color: var(--umber); text-decoration: none; }
+#panel .economics-investigation .release-hero h2,
+#panel .warehouse-investigation .release-hero h2,
+#panel .assurance-investigation .release-hero h2 { color: var(--ink); font-size: 20px; line-height: 1.25; margin: 6px 0 8px; }
+#panel .assurance-state {
   border-radius: 0;
-  border: 1px solid var(--rule);
-  background: var(--surface-tint);
-  color: var(--ink);
   font-family: var(--font-mono);
-  font-size: 12px;
-  font-weight: 600;
 }
-.assurance-state.good { background: var(--teal-bg); color: var(--teal); border-color: var(--teal-border); }
-.assurance-state.bad { background: var(--bad-bg); color: var(--bad); border-color: var(--bad-border); }
-.assurance-state.unknown { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-border); }
-.assurance-table { border-radius: 0; border-color: var(--rule); }
-.assurance-table th, .assurance-table caption { background: var(--surface-tint); color: var(--ink-secondary); }
-.assurance-flow > section { border-radius: 0; border-color: var(--rule); border-top-color: var(--teal); background: var(--surface-tint); }
-.assurance-flow > section:nth-child(2) { background: var(--surface); border-top-color: var(--umber); }
-.assurance-flow button, .assurance-selected-record + button, .assurance-investigation button:not([data-assurance-stage]) {
-  border-radius: 2px;
-  border-color: #9da7af;
-  color: var(--ink);
-  font-size: 13px;
-}
-.assurance-flow button:hover, .assurance-investigation button:not([data-assurance-stage]):hover { background: var(--teal-bg); border-color: var(--teal); }
-.assurance-selected-record:not(:empty) { background: var(--teal-bg); border-left-color: var(--teal); }
+#panel .assurance-table { border-radius: 0; border-color: var(--rule); }
+#panel .assurance-flow > section { border-radius: 0; border-color: var(--rule); border-top-color: var(--teal); background: var(--surface-tint); }
+#panel .assurance-flow > section:nth-child(2) { background: var(--surface); border-top-color: var(--umber); }
+#panel .assurance-selected-record:not(:empty) { background: var(--teal-bg); border-left-color: var(--teal); }
 

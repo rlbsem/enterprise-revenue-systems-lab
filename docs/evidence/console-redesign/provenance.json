@@ -3,8 +3,8 @@
   "baseline_revision": "ce6cb9f96d17811ac345f63224cf76321d1f3b25",
   "captured_utc": "2026-12-29T22:58:03.138246+00:00",
   "redesigned_web_sha256": {
-    "web/index.html": "e1cf5f00d78121d0304f300da8d905c152fe6b993661c709050dba233786de07",
-    "web/style.css": "fc3c7c1b234b45a41c5a2d0406b0930a01ce67ed340ae9d311374c3d2998e4fa"
+    "web/index.html": "18ad615aa8fa9c369b422d9962f8d6ddb5b2d5e2db38d2f45d344d0565712add",
+    "web/style.css": "abcc4a66897eec7d9a96803a3945f0b1aec7edc6c7a3473bb31109b580fe33c8"
   },
   "screenshots_sha256": {
     "after-analytics-1440.png": "0895bafd8217706ac0973a74f749e10680b3ae08099b7b8aa94483900a39b25a",
