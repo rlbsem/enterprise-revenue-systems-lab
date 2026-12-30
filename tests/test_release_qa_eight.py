@@ -62,7 +62,7 @@ def test_fresh_eight_case_captures_bind_current_source_and_images(name):
 def test_readme_images_use_fresh_release_captures_without_losing_routes():
     text = (ROOT/"README.md").read_text(encoding="utf-8")
     images = re.findall(r'<img src="([^"]+)"', text)
-    assert images and all(p.startswith(("docs/images/release-qa-eight/", "docs/images/measurement-integrity/", "docs/images/architecture-assurance/", "docs/images/integration-economics/")) for p in images)
+    assert images and all(p.startswith(("docs/evidence/console-redesign/", "docs/images/release-qa-eight/", "docs/images/measurement-integrity/", "docs/images/architecture-assurance/", "docs/images/integration-economics/")) for p in images)
     assert all((ROOT/p).is_file() for p in images)
     assert "## Fourteen investigations" in text
     html = (ROOT/"web/index.html").read_text(encoding="utf-8")

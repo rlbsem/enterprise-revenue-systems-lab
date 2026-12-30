@@ -18,7 +18,9 @@ Open `?case=release-assurance` in a local preview. This route is included on mai
 
 The candidate did not outperform the reference in the final suite; both passed. The earlier rejected run remains visible. Rollback changes subsequent routing and does not erase the already committed task.
 
-<img src="images/release-assurance/release-assurance-desktop.png" width="900" alt="Actual rendered Lab investigation showing recorded comparisons, release stages and finite acceptance evidence">
+<img src="evidence/console-redesign/after-release-1440.png" width="900" alt="Modernized Lab release-assurance investigation showing recorded comparisons, release stages and finite acceptance evidence">
+
+*Current Atlas presentation capture ([full gallery & provenance](evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original release-assurance screenshot](images/release-assurance/release-assurance-desktop.png).*
 
 ## Source and integrity
 

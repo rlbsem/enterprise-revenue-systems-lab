@@ -27,16 +27,16 @@
       "bytes": 759
     },
     "README.md": {
-      "sha256": "297e0ba701906814e7484b8606cec99c6aaeec69817277c2a20c4b75fa3c8406",
-      "bytes": 26786
+      "sha256": "041b0108497a6a3a441a08cfd39f8e9001e05904a5f45d8db97385ee5f7862c1",
+      "bytes": 29259
     },
     "compose.yaml": {
       "sha256": "6fa832fadd466e69af04f07610315cb04d3c13a6d53d94334a2fd805fccfcf8f",
       "bytes": 487
     },
     "docs/acquisition-governance.md": {
-      "sha256": "6dfc4613347813cb62ec64a0051d1f83d46178765f8eb5df1f8798d1166cdeaa",
-      "bytes": 8859
+      "sha256": "53d94fe8d483e6bddce0e93042952d670f187cfcf39e492dac22b409ba587857",
+      "bytes": 9157
     },
     "docs/analytics-engineering.md": {
       "sha256": "5eeba51c1f60931e7f2e9d3345b4ab643c10b9b04cf30d53f7fd63df4884658e",
@@ -143,16 +143,44 @@
       "bytes": 3465
     },
     "docs/evidence/console-redesign/README.md": {
-      "sha256": "a696e64f9190247ec54cee0966f6481eb4de40e786b6ff3f6f82f30fa9d3b8b0",
-      "bytes": 1255
+      "sha256": "8679062b960a26bdd3af9e3bd0831660cf62520b493934e7946af5dd2939a0a0",
+      "bytes": 2001
+    },
+    "docs/evidence/console-redesign/after-acquisition-1440.png": {
+      "sha256": "c82cc873132ed0f6aaf516785437cf519c49e9c85e9d1b2a2389bf73f740bfe4",
+      "bytes": 132478
     },
     "docs/evidence/console-redesign/after-analytics-1440.png": {
       "sha256": "0895bafd8217706ac0973a74f749e10680b3ae08099b7b8aa94483900a39b25a",
       "bytes": 271223
     },
+    "docs/evidence/console-redesign/after-control-1440.png": {
+      "sha256": "1b3cdcd6e3003564fab203863d44810059a31837af43772f59a0af66759dce44",
+      "bytes": 121189
+    },
+    "docs/evidence/console-redesign/after-economics-1440.png": {
+      "sha256": "5cbb23c7546d8f897fe207c9e2153369d46f3296ea6fd653879df101844f2b3d",
+      "bytes": 129436
+    },
+    "docs/evidence/console-redesign/after-estate-1440.png": {
+      "sha256": "d90eba0ffc566715440807b88aecae11dc872bfe1e6078ae217d1953c3a2abd3",
+      "bytes": 122897
+    },
+    "docs/evidence/console-redesign/after-gtm-enterprise-1440.png": {
+      "sha256": "0b8b5bf63c730bd920508f97231b701a0b3ea91b9308c761588f3c0785998aae",
+      "bytes": 126892
+    },
+    "docs/evidence/console-redesign/after-gtm-research-1440.png": {
+      "sha256": "a898a1e57960de1dcde138b404e68118c3f57456645311663607e575cc7db2ca",
+      "bytes": 126738
+    },
     "docs/evidence/console-redesign/after-integrity-1440.png": {
       "sha256": "6425b44c9c5baf0714fc7f3bba881d40e978a572889ceeacb62b0b3593c9d633",
       "bytes": 269968
+    },
+    "docs/evidence/console-redesign/after-measurement-1440.png": {
+      "sha256": "d9be0a30a4475311031fbff71636e5071076856b8b5c46baac50bc34ab7e1253",
+      "bytes": 130183
     },
     "docs/evidence/console-redesign/after-mobile-320.png": {
       "sha256": "f533cc3b6d711b1321807a022eadcba5ae1ed8589e8a0da527a4f0fcfe49e4e4",
@@ -165,6 +193,10 @@
     "docs/evidence/console-redesign/after-release-1440.png": {
       "sha256": "2b684d12a5fd25c335a8527da147b8385329d5ae0005882052eaadba55d4aab9",
       "bytes": 473130
+    },
+    "docs/evidence/console-redesign/after-revenue-1440.png": {
+      "sha256": "9d56f42ac8f98638f4920cb37ab6f25872e380c08fd434fa68e4c5fd20d74952",
+      "bytes": 128680
     },
     "docs/evidence/console-redesign/after-seller-1440.png": {
       "sha256": "475e772a3e1c5fd48980e9eed76823bd212ad9a6adf12d1ce2523084b2c5a0ca",
@@ -183,8 +215,8 @@
       "bytes": 194211
     },
     "docs/evidence/console-redesign/provenance.json": {
-      "sha256": "40fa5d866058f57d730095f8c81c5157050ccfa81641104e5df886f0365d845e",
-      "bytes": 1523
+      "sha256": "f2fc8b31fcf62d08e343b666b23d7ac09029b2973c2566780e78d05bf6c45e20",
+      "bytes": 2328
     },
     "docs/evidence/gtm-integration/README.md": {
       "sha256": "48f08f5c6481de8fbbf7a11d11a59bcb7ab1418e72b75bfb61682b5f02e052b6",
@@ -219,8 +251,8 @@
       "bytes": 3986
     },
     "docs/evidence/integration-economics/README.md": {
-      "sha256": "d0bd43337b7848aa2bca08abb81ae94b1a1735228254be434f6bb52dcbd14d4a",
-      "bytes": 3676
+      "sha256": "cc677956eb7f94dc6d8671a156a4f754b88fef989ad55ca41119238f9d8f60d0",
+      "bytes": 4004
     },
     "docs/evidence/integration-economics/browser.json": {
       "sha256": "a4d4a5cf0194b13fba20b6c1ebbe3083010a6e8f9f650a733ff7c6f32c4abd60",
@@ -491,8 +523,8 @@
       "bytes": 1231
     },
     "docs/gtm-investigation.md": {
-      "sha256": "76c9502a6f251a47ad6792d36880366d8ac28bd390d893eb64044628a13bebe6",
-      "bytes": 5030
+      "sha256": "ac4ba1f34860988add07de40397acb2d121db869616ebd169d8bd45d2ea7f14b",
+      "bytes": 5264
     },
     "docs/images/acquisition-governance/acquisition-governance-desktop.png": {
       "sha256": "e1f1cec3bf91b672f34c041bd8137cc4d56019b671e5b03781b56307d67ad2be",
@@ -1031,16 +1063,16 @@
       "bytes": 8270
     },
     "docs/measurement-integrity.md": {
-      "sha256": "692f8fb9e2c2150cad64c9dcf992ab1d7b4190f4cc955ca221a772d6310b1a0d",
-      "bytes": 5921
+      "sha256": "6d846ec3476508a2f8e7a6e5e508db6aff60816416ede07d9b7df6d8520d68c5",
+      "bytes": 6213
     },
     "docs/model-release-assurance.md": {
-      "sha256": "525ca7c512805a10880abc7b5f1b594ae4939c04dcfac7ba660ee411fd3fbe3a",
-      "bytes": 6174
+      "sha256": "8906282b12299554b104e2a403cbd337ae1e3793402712b9295bc35fc6fd427f",
+      "bytes": 6439
     },
     "docs/release-qa-eight.md": {
-      "sha256": "9b579d10fa302f760247416a94ad085212a53c8197741bfb8465de9887adc886",
-      "bytes": 6176
+      "sha256": "f5727296e841bb33fb8d9170acb1440036aaa886b75a3ff31553f7fd45bf708e",
+      "bytes": 6675
     },
     "docs/reproduction.md": {
       "sha256": "9e46bc9e7a3ede80de59a3b95f62c3034b32fd9ba6d29d48cd8fe55c4715bd76",
@@ -1051,8 +1083,8 @@
       "bytes": 4377
     },
     "docs/sdr-account-intelligence.md": {
-      "sha256": "d7386d93dac23326299f63027109b55dd66fa7b3488a78c957e19ec56bff9049",
-      "bytes": 6832
+      "sha256": "bbcf4e0bd186a4e5fd1d6d6ed3ef8f14a9e263ee2c020401ce86028c00f491b5",
+      "bytes": 7098
     },
     "pyproject.toml": {
       "sha256": "5e042a7d84aff7bf8fb7be25a8122f1f2b575dc2dfa5dcc8158a7afb6b9672f0",
@@ -1387,8 +1419,8 @@
       "bytes": 3378
     },
     "tests/test_release_qa_eight.py": {
-      "sha256": "1fa9c1a5f3519d31de5bc75ccb719c2c8edbe14433d6db8c505c65e58556f9d7",
-      "bytes": 4492
+      "sha256": "ff9e2361c240f614faa7c902cb1ebf3ae1cc08edb3f57dcf63a9bb8e839fb390",
+      "bytes": 4527
     },
     "tests/test_research.py": {
       "sha256": "d18227ddb521a326fafb1d35b233d8ebf12d041a8f57ed8f3309682983abe6fc",

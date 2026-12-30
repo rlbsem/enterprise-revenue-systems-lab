@@ -9,17 +9,17 @@ PR #10 is reconciled with main `834750dcc50b1759c736e0e081d1bf8aca41fb5a`, the P
 - Correct the secondary "Six investigations" label to eight and update current documentation to acknowledge that PR #11 is merged. Model-evaluation candidates remain correctly described as candidates.
 - Point README images at new current captures. Earlier main and PR #10 images, raw records and contemporaneous provenance remain unchanged. Archived notes describing an unmerged source or fewer investigations describe their capture-time state, not current release status.
 
-## Genuine current screenshots
+## Current Atlas presentation
 
-[All presentation captures and 340 view checks](evidence/release-qa-eight/presentation.json) · [Research](evidence/release-qa-eight/research.json) · [Model release](evidence/release-qa-eight/release.json) · [Revenue Integrity](evidence/release-qa-eight/integrity.json) · [Analytics Engineering](evidence/release-qa-eight/analytics.json).
+For the current modernized fourteen-investigation Atlas interface, see the [console redesign gallery & provenance](evidence/console-redesign/README.md) ([Seller Authority](evidence/console-redesign/after-seller-1440.png) · [Analytics Engineering](evidence/console-redesign/after-analytics-1440.png) · [Revenue Integrity](evidence/console-redesign/after-integrity-1440.png)).
+
+## Historical eight-investigation release-QA screenshots (preserved byte-for-byte)
+
+[All historical presentation captures and 340 view checks](evidence/release-qa-eight/presentation.json) · [Research](evidence/release-qa-eight/research.json) · [Model release](evidence/release-qa-eight/release.json) · [Revenue Integrity](evidence/release-qa-eight/integrity.json) · [Analytics Engineering](evidence/release-qa-eight/analytics.json).
 
 These five runners produce 34 unedited screenshots and 490 layout/contrast observations. The dedicated runners also check 36 automated accessibility states. Widths include 320, 390, 768, 1024 and 1440 pixels. Artifact validation, all four evidence tabs, keyboard navigation, exact ZIP downloads and refusal of altered imports remain covered. Automated results are not a complete assistive-technology audit.
 
-![Reconciled eight-investigation seller page](images/release-qa-eight/presentation/seller-overview.png)
-
-![Preserved Analytics Engineering investigation](images/release-qa-eight/analytics/analytics-engineering-desktop.png)
-
-[Analytics mobile](images/release-qa-eight/analytics/analytics-engineering-mobile.png) · [Recovered financial comparison](images/release-qa-eight/integrity/revenue-integrity-recovery.png) · [Native CRM record view](images/release-qa-eight/presentation/connected-overview.png).
+Historical eight-investigation captures preserved unchanged: [reconciled seller page](images/release-qa-eight/presentation/seller-overview.png) · [Analytics Engineering desktop](images/release-qa-eight/analytics/analytics-engineering-desktop.png) · [Analytics mobile](images/release-qa-eight/analytics/analytics-engineering-mobile.png) · [Recovered financial comparison](images/release-qa-eight/integrity/revenue-integrity-recovery.png) · [Native CRM record view](images/release-qa-eight/presentation/connected-overview.png).
 
 Each provenance record binds the current source files and exact PNG hashes. New captures are under `docs/images/release-qa-eight`; no historical image is replaced. The first working capture exposed the stale secondary count, which was corrected before final capture; those working files remain private under `.cache`.
 

@@ -1,6 +1,12 @@
 # Integration economics and warehouse browser proof
 
-These captures come from the actual static `dist/` application at the GitHub Pages subpath. They are new records, separate from every historical source or Lab screenshot. No model, vendor, solver or source-engine execution occurs during capture.
+## Current Atlas presentation
+
+![Modernized Enterprise Integration Economics investigation](../console-redesign/after-economics-1440.png)
+
+*Current Atlas presentation capture ([full gallery & provenance](../console-redesign/README.md)). Historical font-fix acceptance captures below remain preserved byte-for-byte.*
+
+These historical captures come from the actual static `dist/` application at the GitHub Pages subpath. They are separate from every historical source or current redesign screenshot. No model, vendor, solver or source-engine execution occurs during capture.
 
 [Current browser record](font-fix/browser.json) binds the UI files and exact image hashes, responsive layouts, automated accessibility observations and every catalog route. Automated accessibility checks do not replace assistive-technology review.
 
