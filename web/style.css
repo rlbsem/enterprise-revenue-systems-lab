@@ -868,6 +868,11 @@ th {
   table { display: block; overflow-x: auto; }
   .metrics, .integrity-amounts { grid-template-columns: 1fr; }
   .metric, .integrity-amounts > div { border-right: 0; }
+  .workspace, main, .case, #panel, .assurance-investigation, .acquisition-investigation, .economics-investigation, .warehouse-investigation { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+  .tag, .recording-badge, .source-repo-link, button.primary, .button, .breadcrumb { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+  .facts p { flex-wrap: wrap; }
+  .assurance-investigation .facts p, .economics-investigation .facts p, .warehouse-investigation .facts p { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .assurance-table, .analytics-table, .tabs, .investigation-grid, pre, code { max-width: 100%; }
 }
 
 /* Atlas overrides over immutable assurance.css */

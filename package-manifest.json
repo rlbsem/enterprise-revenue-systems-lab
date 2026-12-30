@@ -183,7 +183,7 @@
       "bytes": 194211
     },
     "docs/evidence/console-redesign/provenance.json": {
-      "sha256": "18327adc825b2409907a0eba6403a2f997bec80092b8f7c3c0fcfded5c2c3e96",
+      "sha256": "a2ac87499413c3e28019505d2a103b6a857d4620228bf73b63f9f5c8e134ab18",
       "bytes": 1523
     },
     "docs/evidence/gtm-integration/README.md": {
@@ -3315,8 +3315,8 @@
       "bytes": 14788
     },
     "web/style.css": {
-      "sha256": "418983afde933816c019585a5cdb27fcfe2b44812dc2760a3c7c12d94bca081b",
-      "bytes": 30004
+      "sha256": "fc3c7c1b234b45a41c5a2d0406b0930a01ce67ed340ae9d311374c3d2998e4fa",
+      "bytes": 30641
     },
     "web/warehouse.js": {
       "sha256": "330168b6a1efabeecf97466794e85bda41debb20a335ce2ff282d60f6f6cd47d",
