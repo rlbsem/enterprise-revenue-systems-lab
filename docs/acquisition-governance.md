@@ -59,6 +59,8 @@ Browser checks require Playwright Chromium. The public browser requires no Pytho
 
 The **historical three-company bundle** contains no native vendor connection. A later separate bounded native read-only HubSpot acceptance is linked above. The static Lab has no privileged controls or live API connection; it does not establish full production deployment, statutory accounting, universal exactly-once execution or independent human security certification.
 
-![Actual acquisition identity explorer](images/acquisition-governance/acquisition-governance-desktop.png)
-![Actual annual financial publication](images/acquisition-governance/acquisition-governance-finance.png)
-![Actual mobile financial view](images/acquisition-governance/acquisition-governance-mobile.png)
+## Current Atlas presentation
+
+![Modernized Acquisition Governance investigation](evidence/console-redesign/after-acquisition-1440.png)
+
+*Current Atlas presentation capture ([full gallery & provenance](evidence/console-redesign/README.md)). Historical acceptance captures preserved byte-for-byte: [original acquisition desktop](images/acquisition-governance/acquisition-governance-desktop.png) · [original annual financial publication](images/acquisition-governance/acquisition-governance-finance.png) · [original mobile financial view](images/acquisition-governance/acquisition-governance-mobile.png).*

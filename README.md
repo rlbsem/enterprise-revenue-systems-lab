@@ -12,9 +12,7 @@ The hosted explorer is a static review surface with recorded evidence. Model inf
 
 ![Modernized Executive Engineering Evidence Atlas — Seller Authority investigation](docs/evidence/console-redesign/after-seller-1440.png)
 
-*Fresh presentation capture of the modernized Executive Engineering Evidence Atlas featuring the 2x7 obsidian investigation ribbon ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical release-QA acceptance captures remain preserved byte-for-byte below.*
-
-<img src="docs/images/release-qa-eight/presentation/seller-overview.png" alt="Historical seller investigation screenshot" width="780">
+*Current presentation capture of the modernized Executive Engineering Evidence Atlas featuring the 2×7 obsidian investigation ribbon ([full before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical release-QA acceptance capture preserved byte-for-byte: [original seller-overview screenshot](docs/images/release-qa-eight/presentation/seller-overview.png).*
 
 The historical first nine investigations and their captured evidence remain preserved. The acquisition investigation is added separately to the existing 13, with its own pinned historical three-company bundle and distinct links to newer HubSpot and 50-company evidence. Earlier assurance captures stay archived. [Original release QA provenance](docs/release-qa-eight.md) · [Acquisition evidence guide](docs/acquisition-governance.md).
 
@@ -31,7 +29,9 @@ The historical first nine investigations and their captured evidence remain pres
 
 These cases are included on `main` and verified in the local static Pages-path build. Check the [Pages deployment history](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/pages.yml?query=branch%3Amain) and [hosted verification](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/hosted.yml?query=branch%3Amain) for the version currently published. [Evidence and execution boundaries](docs/integration-economics.md).
 
-<img src="docs/images/integration-economics/font-fix/economics-integration-desktop.png" alt="Actual static architecture decision showing three calculated synthetic annual integration alternatives" width="900">
+<img src="docs/evidence/console-redesign/after-economics-1440.png" alt="Modernized Lab integration economics investigation showing three calculated synthetic annual alternatives" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original economics-integration screenshot](docs/images/integration-economics/font-fix/economics-integration-desktop.png).*
 
 ## Fourteen investigations
 
@@ -69,7 +69,9 @@ Three recorded local implementations are now inspectable through the same static
 | [MarTech Data Reliability](docs/architecture-assurance.md#martech-data-reliability) · `?case=reliability-operations` | Reject a wrong-value reporting candidate despite equal row counts; inspect source bytes, checkpoints and recovery | Recorded independent local HTTP sources and DuckDB; not native marketing-platform acceptance |
 | [Temporal Audience Assurance](docs/architecture-assurance.md#temporal-audience-assurance) · `?case=temporal-assurance` | Compare original and restated history, current permission gates and independent destination receipts | Recorded local PostgreSQL/SQLite/HTTP effects; no prospect communication or present-day activation authority |
 
-<img src="docs/images/architecture-assurance/estate-desktop.png" alt="Actual static Lab showing company-scoped retirement consequences and an interactive requirement chain" width="900">
+<img src="docs/evidence/console-redesign/after-estate-1440.png" alt="Modernized Lab enterprise change assurance investigation showing company-scoped retirement consequences and interactive requirement chain" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original estate-desktop screenshot](docs/images/architecture-assurance/estate-desktop.png).*
 
 [Source pins, verification and execution boundaries](docs/architecture-assurance.md) · [Genuine screenshots and browser evidence](docs/evidence/architecture-assurance/README.md). These investigations are now included on the main branch. Confirm the currently published version through [Pages deployments](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/pages.yml?query=branch%3Amain) and [hosted verification](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/hosted.yml?query=branch%3Amain); local execution evidence remains separate from hosting.
 
@@ -79,7 +81,9 @@ The ninth investigation traces synthetic Evermere contracts and payments to repo
 
 Current warehouse case: `?case=warehouse-verification`; preserved conversion case: `?case=measurement-integrity`. The warehouse case now links the [native synthetic dbt-BigQuery MERGE acceptance](https://github.com/rlbsem/first-party-measurement-assurance/blob/8259a65a6a9ceb3ccb08827733ab6a703c2de99d/docs/evidence/native-dbt-bigquery/README.md) alongside its preserved [public-sample SQL and local dbt evidence](docs/integration-economics.md#ga4-warehouse-verification). This change has been merged. [Pages deployments](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/pages.yml?query=branch%3Amain) and [hosted checks](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/hosted.yml?query=branch%3Amain) identify the published revision. [Evidence and reproduction](docs/measurement-integrity.md).
 
-<img src="docs/images/measurement-integrity/measurement-integrity-desktop.png" alt="Actual measurement explorer showing source amounts and unresolved conversion findings" width="900">
+<img src="docs/evidence/console-redesign/after-measurement-1440.png" alt="Modernized Lab measurement explorer showing source amounts and unresolved conversion findings" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original measurement-integrity screenshot](docs/images/measurement-integrity/measurement-integrity-desktop.png).*
 
 ## SDR account intelligence
 
@@ -87,7 +91,9 @@ The fifth investigation now includes **[SDR account intelligence](docs/sdr-accou
 
 The `?case=gtm-research` route is included in the main-branch static explorer. [Pages deployments](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/pages.yml?query=branch%3Amain) and [hosted checks](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions/workflows/hosted.yml?query=branch%3Amain) show the public rollout status. The richer research desk does not execute through native Salesforce. [Source lock](sources.lock.json) · [Recorded operator proof](https://github.com/rlbsem/gtm-pipeline-orchestration/blob/81d9381169456ca8893be0ddea483296ac77e12e/docs/evidence/research/operator-proof.json).
 
-<img src="docs/images/release-qa-eight/research/sdr-intelligence-desktop.png" alt="Recorded SDR research: prioritized accounts and selected evidence" width="900">
+<img src="docs/evidence/console-redesign/after-gtm-research-1440.png" alt="Modernized Lab SDR research view showing prioritized accounts and selected Qwen3 evidence" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original sdr-intelligence screenshot](docs/images/release-qa-eight/research/sdr-intelligence-desktop.png).*
 
 ## AI Model Release Assurance
 
@@ -95,7 +101,9 @@ The sixth investigation follows actual recorded model failures through finite-su
 
 Route: `?case=release-assurance`, included on `main`. [Evidence and execution boundaries](docs/model-release-assurance.md) · [Genuine screenshots and browser checks](docs/evidence/release-assurance/README.md). Pages deployment and hosted verification establish public availability separately from local checks.
 
-<img src="docs/images/release-qa-eight/release/release-assurance-desktop.png" alt="Actual Lab release-assurance interface with rejected results, bounded acceptance and inspectable recorded stages" width="900">
+<img src="docs/evidence/console-redesign/after-release-1440.png" alt="Modernized Lab release-assurance interface with rejected results, bounded acceptance and inspectable recorded stages" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original release-assurance screenshot](docs/images/release-qa-eight/release/release-assurance-desktop.png).*
 
 ## Revenue Integrity: commitment to cash
 
@@ -103,7 +111,9 @@ The seventh investigation follows a recorded $1,500 posting discrepancy through 
 
 Route: `?case=revenue-integrity`, included on `main`. [Evidence and financial derivation](docs/revenue-integrity.md) · [Actual browser screenshots](docs/evidence/revenue-integrity/README.md). The source platform remains pinned to its recorded acceptance revision; this static case is included on `main`, while actual hosted publication is independently checked by the Pages and hosted-verification workflows.
 
-<img src="docs/images/release-qa-eight/integrity/revenue-integrity-desktop.png" alt="Actual static Revenue Integrity investigation showing synthetic invoice, ERP, cash and ARR values with the unresolved $1,500 difference" width="900">
+<img src="docs/evidence/console-redesign/after-integrity-1440.png" alt="Modernized Lab Revenue Integrity investigation showing synthetic invoice, ERP, cash and ARR values with the unresolved $1,500 difference" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original revenue-integrity screenshot](docs/images/release-qa-eight/integrity/revenue-integrity-desktop.png).*
 
 ## Analytics Engineering — Model Correctness & Performance
 
@@ -111,7 +121,9 @@ The eighth investigation connects financial grain, actual SQL/dbt dependencies a
 
 Route: `?case=analytics-engineering`, merged through PR #11. [Evidence, execution boundaries and reproduction](docs/analytics-engineering.md) · [Actual screenshots and browser verification](docs/evidence/analytics-engineering/README.md). Pages deployment and hosted verification establish public availability separately from local checks.
 
-<img src="docs/images/release-qa-eight/analytics/analytics-engineering-desktop.png" alt="Actual model selector, financial grain and clickable dbt lineage with separate fixture and benchmark evidence" width="900">
+<img src="docs/evidence/console-redesign/after-analytics-1440.png" alt="Modernized Lab model selector, financial grain and clickable dbt lineage with separate fixture and benchmark evidence" width="900">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original analytics-engineering screenshot](docs/images/release-qa-eight/analytics/analytics-engineering-desktop.png).*
 
 ## Open the hosted explorer or run it locally
 
@@ -147,7 +159,9 @@ These three scenarios replay an unchanged saved response through the original Wo
 
 The opt-in local interface, `revenue-lab serve --execute`, invokes only approved scenarios. It uses isolated workspaces, package/version checks, bounded process trees, explicit local execution authority and one execution lane. Fresh model inference requires a real configured endpoint and `SELLER_MODEL_KEY`; unavailable inference never produces fabricated success. [Full reproduction instructions](docs/reproduction.md).
 
-<img src="docs/images/release-qa-eight/presentation/control-overview.png" alt="Recovery investigation screenshot" width="780">
+<img src="docs/evidence/console-redesign/after-control-1440.png" alt="Modernized Lab recovery investigation screenshot" width="780">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original control-overview screenshot](docs/images/release-qa-eight/presentation/control-overview.png).*
 
 ## Executed evidence
 
@@ -159,7 +173,9 @@ The opt-in local interface, `revenue-lab serve --execute`, invokes only approved
 
 The current hosted workflow status is visible in [GitHub Actions](https://github.com/rlbsem/enterprise-revenue-systems-lab/actions). Local and hosted checks answer different questions. [Hosted verification](docs/evidence/hosted-verification/README.md) records public-site observations separately from source and build checks. [Claim-to-evidence guide and limitations](docs/evidence-guide.md).
 
-<img src="docs/images/release-qa-eight/presentation/revenue-overview.png" alt="Revenue investigation screenshot" width="780">
+<img src="docs/evidence/console-redesign/after-revenue-1440.png" alt="Modernized Lab revenue investigation screenshot" width="780">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original revenue-overview screenshot](docs/images/release-qa-eight/presentation/revenue-overview.png).*
 
 ## Architecture and verification
 
@@ -187,7 +203,9 @@ The source engine implementations remain unchanged: [Customer Signal & Activatio
 
 **AI Account Intelligence to Qualified Pipeline** lets an SDR inspect account signals, review AI research and a suggested next step, check the responsible owner and CRM handoff, and follow synthetic meeting/opportunity feedback to the existing navigation. The fifth investigation is part of the main-branch explorer; public availability is tracked by the Pages and hosted-verification workflows.
 
-<img src="docs/images/release-qa-eight/presentation/gtm-enterprise-overview.png" alt="GTM evidence view showing USD synthetic pipeline, source account qualification and opportunity evidence" width="780">
+<img src="docs/evidence/console-redesign/after-gtm-enterprise-1440.png" alt="Modernized Lab GTM evidence view showing USD synthetic pipeline, source account qualification and opportunity evidence" width="780">
+
+*Current Atlas presentation ([gallery](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original gtm-enterprise screenshot](docs/images/release-qa-eight/presentation/gtm-enterprise-overview.png).*
 
 [Evidence boundaries and verification](docs/gtm-investigation.md) · [Screenshot provenance and tests](docs/evidence/gtm-integration/README.md). In the explorer, open `?case=gtm-enterprise`, `?case=gtm-salesforce` or `?case=gtm-qwen`. The browser reads existing records only; no model or Salesforce access is needed.
 

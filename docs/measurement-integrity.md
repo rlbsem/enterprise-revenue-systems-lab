@@ -45,9 +45,11 @@ python scripts/build.py
 
 The runner refuses an existing workspace, verifies all exported input bytes and always selects the local target. It executes original source gates, independently compares physical databases and captures portable rows. No credentials or cloud queries are needed. This does not reproduce native historical Google jobs.
 
-![Actual reconciliation interface](images/measurement-integrity/measurement-integrity-desktop.png)
-![Actual native sample evidence interface](images/measurement-integrity/measurement-integrity-native.png)
-![Actual mobile interface](images/measurement-integrity/measurement-integrity-mobile.png)
+## Current Atlas presentation
+
+![Modernized First-Party Measurement investigation](evidence/console-redesign/after-measurement-1440.png)
+
+*Current Atlas presentation capture ([full gallery & provenance](evidence/console-redesign/README.md)). Historical acceptance captures preserved byte-for-byte: [original reconciliation desktop](images/measurement-integrity/measurement-integrity-desktop.png) · [original native sample evidence](images/measurement-integrity/measurement-integrity-native.png) · [original mobile view](images/measurement-integrity/measurement-integrity-mobile.png).*
 
 ## Updated warehouse verification
 

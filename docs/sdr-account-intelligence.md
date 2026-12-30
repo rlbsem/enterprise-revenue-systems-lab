@@ -12,9 +12,9 @@ This read-only case is included on `main` and is designed for the GitHub Pages p
 4. Inspect the fresh operator run's new source, actual inference and immutable local approval. That run saved the model opening unchanged. A separate recorded browser run demonstrates an edited opening and an exact immutable decision. The viewer cannot submit approvals or fabricate historical decisions.
 5. Navigate to the separate native Salesforce Task and synthetic qualified-pipeline cases. They have different accounts, contexts and contracts.
 
-![Actual desktop research view](images/research/sdr-intelligence-desktop.png)
+![Modernized SDR Account Intelligence view](evidence/console-redesign/after-gtm-research-1440.png)
 
-![Actual recorded local seller decision](images/research/recorded-seller-review.png)
+*Current Atlas presentation capture ([full gallery & provenance](evidence/console-redesign/README.md)). Historical acceptance captures preserved byte-for-byte: [original desktop research view](images/research/sdr-intelligence-desktop.png) · [original recorded local seller decision](images/research/recorded-seller-review.png).*
 
 ## Evidence and lineage
 
