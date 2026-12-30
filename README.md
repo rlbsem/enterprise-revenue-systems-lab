@@ -10,7 +10,11 @@ This application makes those boundaries inspectable. Follow source records, deci
 
 The hosted explorer is a static review surface with recorded evidence. Model inference, database-backed execution and original-engine replay remain local. [Deployment and verification](docs/deployment.md).
 
-<img src="docs/images/release-qa-eight/presentation/seller-overview.png" alt="Seller investigation screenshot" width="780">
+![Modernized Executive Engineering Evidence Atlas — Seller Authority investigation](docs/evidence/console-redesign/after-seller-1440.png)
+
+*Fresh presentation capture of the modernized Executive Engineering Evidence Atlas featuring the 2x7 obsidian investigation ribbon ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical release-QA acceptance captures remain preserved byte-for-byte below.*
+
+<img src="docs/images/release-qa-eight/presentation/seller-overview.png" alt="Historical seller investigation screenshot" width="780">
 
 The historical first nine investigations and their captured evidence remain preserved. The acquisition investigation is added separately to the existing 13, with its own pinned historical three-company bundle and distinct links to newer HubSpot and 50-company evidence. Earlier assurance captures stay archived. [Original release QA provenance](docs/release-qa-eight.md) · [Acquisition evidence guide](docs/acquisition-governance.md).
 
