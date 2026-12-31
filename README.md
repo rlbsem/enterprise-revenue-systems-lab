@@ -6,7 +6,7 @@ An AI-generated proposal can cite the right facts and still imply an unsupported
 
 This application makes those boundaries inspectable. Follow source records, decisions, approval history, receiver effects and financial model outputs. Validate the recorded artifact bytes, download reproduction bundles, or execute approved scenarios against the original engines in an isolated local workspace.
 
-**[Open the published browser explorer](https://rlbsem.github.io/enterprise-revenue-systems-lab/)** · [Claims, evidence and limitations](docs/evidence-guide.md) · [Reproduction guide](docs/reproduction.md)
+**[Open the published browser explorer](https://rlbsem.github.io/enterprise-revenue-systems-lab/)** · [Claims, evidence and limitations](docs/evidence-guide.md) · [Reproduction guide](docs/reproduction.md) · [Cross-portfolio architecture guide](docs/portfolio-architecture-guide.md)
 
 The hosted explorer is a static review surface with recorded evidence. Model inference, database-backed execution and original-engine replay remain local. [Deployment and verification](docs/deployment.md).
 
@@ -51,7 +51,7 @@ These cases are included on `main` and verified in the local static Pages-path b
 | Which integration architecture meets requirements at the lowest defensible cost? | [Enterprise Integration Economics](docs/integration-economics.md): annual source demand, monthly integer-cent accounting, capacity and recorded sensitivities | Synthetic price book; separate bounded local HTTP trials are not enterprise throughput, vendor prices or realized savings. |
 | Can late history or an old receipt authorize a new audience action? | [Temporal Audience Assurance](docs/architecture-assurance.md): two-time decisions, scoped permissions and independent effects | Recorded synthetic clocks and local services; the viewer cannot activate an audience. |
 
-The twenty-three cases draw from eleven pinned source repositories, with research imported at a separate revision. The Salesforce and Snowflake case records an actual native synthetic integration; the other cases retain their separate execution boundaries. They are not a single client deployment.
+The twenty-four cases draw from eleven pinned source repositories, with research imported at a separate revision. The Salesforce and Snowflake case records an actual native synthetic integration; the other cases retain their separate execution boundaries. They are not a single client deployment.
 
 ## Acquisition governance: native readback, admission and failure isolation
 
